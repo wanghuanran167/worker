@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+
+# 环境变量与密钥（绝不提交）
+.env
+.env.local
+*.key
+
+# 蒸馏出的人格数据（属于用户隐私，不入库）
+personas/*.json
+data/
+!personas/.gitkeep
+
+# 头像上传
+public/avatars/*
+!public/avatars/.gitkeep
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

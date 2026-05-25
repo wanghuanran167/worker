@@ -1,0 +1,18 @@
+{
+  "name": "nuwa-studio",
+  "version": "1.0.0",
+  "description": "女娲工作室 — 蒸馏任何人的思维方式，装载到任意 AI 上为你干活。基于 alchaincyf/nuwa-skill 方法论。",
+  "type": "commonjs",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  },
+  "license": "MIT"
+}

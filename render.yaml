@@ -1,0 +1,18 @@
+# Render 部署配置（付费版推荐：不休眠 + 持久磁盘）
+services:
+  - type: web
+    name: nuwa-studio
+    env: node
+    plan: starter          # starter = $7/月不休眠；想先免费测试可改成 free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DATA_DIR
+        value: /var/data    # 人格持久化到下面挂载的磁盘
+    disk:
+      name: nuwa-data
+      mountPath: /var/data
+      sizeGB: 1
